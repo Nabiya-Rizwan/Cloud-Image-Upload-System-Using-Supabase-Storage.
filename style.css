@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: url("./storage.bg.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+}
+
+/* Left side container */
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 80px;
+}
+
+/* Glass card */
+.upload-card{
+    width: 350px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    color: white;
+}
+
+.upload-card h2{
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.upload-card input{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 8px;
+    background: white;
+    border-radius: 5px;
+    border: none;
+}
+
+.upload-card button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #00c6ff;
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-card button:hover{
+    transform: scale(1.05);
+}
